@@ -1,0 +1,145 @@
+/* Main Container */
+.accounts-container {
+  display: flex;
+  flex-direction: column;
+  min-height: calc(100vh - 70px);
+  background: #0f172a;
+  position: relative;
+}
+
+/* Options Panel - Minimalist Tab Bar */
+.options-panel {
+  display: flex;
+  height: 64px;
+  min-height: 64px;
+  max-height: 64px;
+  flex-shrink: 0;
+  background: #1e293b;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 0;
+  gap: 0;
+  position: relative;
+  z-index: 1;
+}
+
+.option {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: rgba(255, 255, 255, 0.65);
+  font-weight: 500;
+  font-size: 15px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  user-select: none;
+  position: relative;
+  height: 100%;
+  padding: 0 16px;
+  box-sizing: border-box;
+}
+
+.option::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: transparent;
+  transition: all 0.2s ease;
+  z-index: 0;
+}
+
+.option::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: transparent;
+  transition: all 0.2s ease;
+  z-index: 2;
+}
+
+.option > * {
+  position: relative;
+  z-index: 1;
+}
+
+.option:hover {
+  color: rgba(255, 255, 255, 0.95);
+}
+
+.option:hover::before {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.option.active {
+  color: #4cc9f0;
+  font-weight: 600;
+}
+
+.option.active::before {
+  background: rgba(76, 201, 240, 0.08);
+}
+
+.option.active::after {
+  background: #4cc9f0;
+}
+
+.option.active:hover::before {
+  background: rgba(76, 201, 240, 0.12);
+}
+
+@media (max-width: 768px) {
+  .options-panel {
+    height: 56px;
+    min-height: 56px;
+    max-height: 56px;
+  }
+
+  .option {
+    font-size: 14px;
+    padding: 0 12px;
+  }
+}
+
+/* Content Panel */
+.content-panel {
+  flex: 1;
+  padding: 32px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  position: relative;
+  z-index: 0;
+  overflow-y: auto;
+}
+
+@media (max-width: 768px) {
+  .content-panel {
+    padding: 24px 16px;
+  }
+}
+
+/* Placeholder Content */
+.static-content {
+  width: min(800px, 100%);
+  color: rgba(255, 255, 255, 0.7);
+  padding: 48px 32px;
+  text-align: center;
+  font-size: 16px;
+  background: #1e293b;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.address-page,
+.addresses-container {
+  width: 100%;
+  max-width: 1000px;
+}

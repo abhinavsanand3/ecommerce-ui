@@ -1,0 +1,32 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+
+:root {
+  --font-main: "Inter", system-ui, Avenir, Helvetica, Arial, sans-serif;
+
+  --peach-glow: #f7c59fff;
+  --space-indigo: #2a324bff;
+  --slate-grey: #767b91ff;
+  --pale-slate: #c7ccdbff;
+  --alice-blue: #e1e5eeff;
+  color: black;
+  background-color: #0b1220;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+}
+
+#root {
+  width: 100%;
+  height: 100%;
+}
+
